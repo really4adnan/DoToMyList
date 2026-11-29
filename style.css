@@ -1,23 +1,29 @@
+* {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
 :root {
     --gradient: linear-gradient(
         180deg,
         rgba(45, 112, 253, 0.73),
-        #163e92 100%
+        #222D55 100%
     );
-    --dark: #001747;
-    --grey: #b1bacb;
+    --dark: #10152B;
+    --grey: #929AB2;
     --grey-border: rgba(210, 201, 201, 0.75);
-    --grey-light: #eeeeee;
-    --grey-dark: #405175;
-    --blue: #2d70fd;
-    --green: #00d8a7;
+    --grey-light: #EEF0F7;
+    --grey-dark: #66708B;
+    --blue: #526DFF;
+    --green: #22C99A;
     --white: #ffffff;
+    --lavender: #E8EAFE;
+    --surface: #F6F7FC;
 }
 
 body {
     margin: 0;
     height: 100vh;
-    background: var(--gradient);
+    background: linear-gradient(135deg, #10152B, #222D55);
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
@@ -29,12 +35,20 @@ body {
     font-size: 1.1rem;
     padding: 0.7rem 1.5rem;
     width: auto;
-    border-radius: 0.3rem;
+    border-radius: 0.6rem;
     background-color: var(--blue);
     border: none;
     position: absolute;
     right: 0.5rem;
     bottom: 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn:hover {
+    background: #3D54DC;
+    transform: translateY(-2px);
 }
 
 h1,
@@ -53,12 +67,12 @@ p {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    border-radius: 2rem;
-    background: var(--white);
+    border-radius: 1.5rem;
+    background: var(--surface);
     padding: 3rem;
     height: 50%;
     width: 60%;
-    box-shadow: 0 1rem 3rem 1rem rgba(0, 23, 71, 0.15);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
     max-width: 30rem;
 }
 
@@ -67,6 +81,10 @@ h2 {
     height: 3rem;
     color: var(--dark);
     text-align: center;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    letter-spacing: -1.2px;
+    text-transform: uppercase;
 }
  
 .input {
@@ -76,10 +94,17 @@ h2 {
 
 .input-field {
     width: 100%;
-    border: 0.06rem solid #d2d2d2bf;
+    border: 1px solid var(--grey-border);
     border-radius: 0.5rem;
     padding: 1.25rem;
     font-size: 1rem;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.input-field:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 4px rgba(82, 109, 255, 0.12);
 }
 
 input[type="text"]::placeholder {
@@ -170,22 +195,42 @@ input[type="checkbox"]:checked::before {
 .footer {
     display: flex;
     gap: 1.8rem;
-    background-color:var(--white);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
     padding: 1.2rem;
-    border-radius: 0.5rem;
+    border-radius: 0.8rem;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
 }
 
-.made-by, .author {
-    font-size: 0.9rem;
+.footer-label {
+    color: #AAB4D5;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
 }
 
-.made-by {
-    color: var(--grey-dark);
+.footer a {
+    color: #FFFFFF;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.2s ease;
 }
 
-.author {
-    color: var(--blue);
-    font-weight: bold;
+.footer a:hover {
+    color: #AAB5FF;
+}
+
+.footer-divider {
+    color: #7783AA;
+}
+
+.hc {
+    color: #AAB4D5;
+    font-size: 0.7rem;
 }
 
 .scroll {
@@ -205,3 +250,4 @@ input[type="checkbox"]:checked::before {
  .scroll::-webkit-scrollbar-track {
    display: none;
 }
+
