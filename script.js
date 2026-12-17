@@ -58,17 +58,15 @@ function deleteAllTasks() {
 }
 
 function displayTasks() {
-   
-function displayTasks() {
     todoList.innerHTML = "";
 
     if (todo.length === 0) {
         todoList.innerHTML = "<li>It looks like you're free! Wanna add a task?</li>";
     } else {
         todo.forEach((item, index) => {
-            const p = document.createElement("p");
+            const li = document.createElement("li");
 
-            p.innerHTML = `
+            li.innerHTML = `
                 <div class="todo-container">
                     <input type="checkbox" class="checkbox"
                     id="input-${index}"
@@ -80,17 +78,15 @@ function displayTasks() {
                 </div>
             `;
 
-            p.querySelector(".checkbox").addEventListener("change", () => {
+            li.querySelector(".checkbox").addEventListener("change", () => {
                 toggleTask(index);
             });
 
-            todoList.appendChild(p);
+            todoList.appendChild(li);
         });
     }
 
     todoCount.textContent = todo.length;
-}
-
 }
 
 function saveToLocalStorage() {
