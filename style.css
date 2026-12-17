@@ -159,7 +159,7 @@ input[type="checkbox"]::before {
     font-size: 1.7rem;
     text-align: center;
     border: 0.06rem solid var(--grey-border);
-    border-radius: 50%;
+    border-radius: 4px;
     color: transparent;
 }
 
@@ -167,7 +167,7 @@ input[type="checkbox"]:checked::before {
    color: var(--white);
    background-color: var(--green);
    border: 0.06rem solid var(--green);
-   border-radius: 50%;
+   border-radius: 4px;
 }
 
 .counter {
