@@ -1,37 +1,31 @@
-# DoToMyList!!
+# DoToMyList
 
-### Do something. Put it on the list. Actually do it. Revolutionary, I know.
+heyya guys, this is the repo of my project DoToMyList idk why i am even saying this you'll know that already...
 
-DoToMyList is a sample, lightweight to-do list web app built to help you keep track of tasks without drowning in complicated productivity tools.
+This is DoToMyList!!
 
-I dunno why i built this.. just review it it's good.
+wanna know what is it??
 
-## Live Demo
-**[Click Here](https://dotomylist.vercel.app)**
+do to my list is a simple frontend beginner project of a to-do list.. what's a todo list?? todo list is a software that helps you in naming your daily goals in a particular place so that you'll remember! (reality? i myself would never use this!)
 
-## Features
--**Add tasks:** add if you wanna add..
--**Mark as completed:** mark if you added a task and completed it..
--**Edit Tasks:** edit tasks if you added one and wanna change it..
--**Local Storage:** all will be saved locally.. dw if you close the web..
---**Delete All:** if you become sudden lazy just delete these hecks.
+so, you'll might be thinking, what does it do?
+it has many features such as.. *Add Your Task*,,, *Edit Your Task*,,, *Delete all tasks if you suddenly become lazy*
 
-## Built With
+yeah here's all!!
 
-- **HTML5** – The structure.
-- **CSS3** – The looks. We do care about aesthetics.
-- **JavaScript** – The brains behind the operation.
-- **Local Storage** – Keeping your tasks around.
-- **Vercel** – Deployment and hosting.
+## AI Declaration
+uhhhh, so i used a little bit of ai in understanding some js, and used some in readme.md which i am replacing with this one.. review it please!!
 
-No frameworks. No massive dependencies. Just the fundamentals.
+## Screenshots
 
-## Run Locally
+![Woah](image.png)
 
-I forgot how to run locally, find out yourself!!
+## What i used??
 
-## Screen of Shots
+it's a simple frontend project made with html, css and js with deployment in vercel
 
-![hehehe](image.png)
+## Why i made this?
 
-Thank You!!! Heheheheheh
+dunno!
+
+## So this is my readme, made by charizard ofc. thanks to see!! byeee
