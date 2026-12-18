@@ -141,6 +141,7 @@ li {
     text-decoration: line-through;
 }
 
+
 #todoList .disabled {
     color: #8f98a8;
 }
@@ -224,9 +225,6 @@ input[type="checkbox"]:checked::before {
     color: #AAB5FF;
 }
 
-.footer-divider {
-    color: #7783AA;
-}
 
 .hc {
     color: #AAB4D5;
