@@ -1,28 +1,23 @@
 * {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: 'DM Sans', sans-serif;
 }
 
 :root {
-    --gradient: linear-gradient(
-        180deg,
-        rgba(45, 112, 253, 0.73),
-        #222D55 100%
-    );
-    --dark: #10152B;
-    --grey: #929AB2;
-    --grey-border: rgba(210, 201, 201, 0.75);
-    --grey-light: #EEF0F7;
-    --grey-dark: #66708B;
-    --blue: #526DFF;
-    --green: #22C99A;
+    --dark: #191B23;
+    --grey: #858995;
+    --grey-border: #E2E0DB;
+    --grey-light: #eae8e2;
+    --grey-dark: #555966;
+    --blue: #786575;
+    --green: #319B79;
     --white: #ffffff;
-    --lavender: #E8EAFE;
-    --surface: #F6F7FC;
+    --lavender: #Ece9ff;
+    --surface: #f4f2ed;
 }
 
 body {
     margin: 0;
-    height: 100vh;
+    min-height: 100vh;
     background: linear-gradient(135deg, #10152B, #222D55);
     display: flex;
     flex-direction: column;
@@ -104,7 +99,7 @@ h2 {
 
 .input-field:focus {
     border-color: var(--blue);
-    box-shadow: 0 0 0 4px rgba(82, 109, 255, 0.12);
+    box-shadow: 0 0 0 4px rgba(120, 101, 245, 0.12);
 }
 
 input[type="text"]::placeholder {
@@ -143,7 +138,7 @@ li {
 
 
 #todoList .disabled {
-    color: #8f98a8;
+    color: #a3a39d;
 }
 
 input[type="checkbox"] {
@@ -196,9 +191,9 @@ input[type="checkbox"]:checked::before {
 .footer {
     display: flex;
     gap: 1.8rem;
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(16px);
     padding: 1.2rem;
     border-radius: 0.8rem;
     align-items: center;
@@ -208,7 +203,7 @@ input[type="checkbox"]:checked::before {
 }
 
 .footer-label {
-    color: #AAB4D5;
+    color: #A5A8B5;
     font-size: 0.7rem;
     font-weight: 600;
     text-transform: uppercase;
@@ -222,12 +217,12 @@ input[type="checkbox"]:checked::before {
 }
 
 .footer a:hover {
-    color: #AAB5FF;
+    color: #b6acff;
 }
 
 
 .hc {
-    color: #AAB4D5;
+    color: #A5A8B5;
     font-size: 0.7rem;
 }
 
@@ -241,7 +236,7 @@ input[type="checkbox"]:checked::before {
 }
 
  .scroll::-webkit-scrollbar-thumb {
-    background-color: var(--blue);
+    background-color: #B4A9FA;
     border-radius: 0.5rem;
 }
 
